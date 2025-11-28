@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@layer base{
+    *{
+        margin: 0;
+        padding: 0;
+       
+    }
+
+    #form{
+        display: none;
+        margin-bottom: 20px;
+    }
+
+    #form.active{
+       display: block;
+    }
+
+}
